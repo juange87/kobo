@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Así configuré mi Kobo · Guía de @guinruneh</title>
+  <meta name="description" content="KOReader, SimpleUI y Reading Log en tu Kobo. Vídeo, guía manual paso a paso para firmware 4.x y todos los archivos de apoyo.">
+  <meta name="theme-color" content="#101a2d">
+  <link rel="canonical" href="https://juanjesus.dev/kobo/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Así configuré mi Kobo">
+  <meta property="og:description" content="La guía manual de @guinruneh: KOReader + SimpleUI + Reading Log. Vídeo, pasos y descargas para Kobo con firmware 4.x.">
+  <meta property="og:url" content="https://juanjesus.dev/kobo/">
+  <meta property="og:image" content="https://juanjesus.dev/kobo/assets/real.jpg">
+  <meta property="og:image:width" content="650">
+  <meta property="og:image:height" content="760">
+  <meta property="og:image:alt" content="El Kobo real de @guinruneh con el panel de Reading Log en modo oscuro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@guinruneh">
+  <meta name="twitter:title" content="Así configuré mi Kobo">
+  <meta name="twitter:description" content="Vídeo, guía paso a paso y descargas. KOReader, SimpleUI y Reading Log en un Kobo con firmware 4.x.">
+  <meta name="twitter:image" content="https://juanjesus.dev/kobo/assets/real.jpg">
+  <meta name="twitter:image:alt" content="Kobo de @guinruneh con Reading Log y SimpleUI">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#guia">Saltar a la guía</a>
+<header class="top wrap">
+  <a class="brand" href="#inicio" aria-label="Mi Kobo, inicio"><span class="brand-icon" aria-hidden="true">▤</span> MI KOBO<span class="brand-sub"> / GUÍA MANUAL</span></a>
+  <nav aria-label="Navegación principal"><a href="#video">Vídeo</a><a href="#guia">La guía</a><a href="#descargas">Descargas <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main id="inicio">
+  <section class="hero wrap" aria-labelledby="titulo">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> TU PRÓXIMA PÁGINA EMPIEZA AQUÍ</p>
+      <h1 id="titulo">Así configuré<br><em>mi Kobo.</em></h1>
+      <p class="intro">Tus libros, tu portada y tu ritmo de lectura.<br>Una guía para dejarlo como el mío, paso a paso.</p>
+      <p class="byline">Por <a href="https://x.com/guinruneh/status/2133148452397740307">@guinruneh ↗</a></p>
+      <div class="actions"><a class="button primary" href="#guia">Empezar la guía <span aria-hidden="true">↗</span></a><a class="button secondary" href="#video">Ver el vídeo <span class="duration">2:19</span></a></div>
+      <div class="hero-meta"><span>Firmware 4.x</span><span>Mac y Windows</span><span>Instalación manual</span></div>
+    </div>
+    <figure class="hero-photo"><img src="assets/real.jpg" width="650" height="760" alt="Mi Kobo blanco con el panel oscuro de Reading Log: libro actual, actividad de lectura y navegación de SimpleUI" fetchpriority="high"><figcaption>El resultado, en mi Kobo. <a href="https://x.com/guinruneh/status/2133148452397740307">Foto original ↗</a></figcaption><span class="photo-tag" aria-hidden="true">MENOS MENÚS. MÁS LIBROS.</span></figure>
+  </section>
+  <div class="stack wrap" aria-label="Las tres piezas de la configuración"><p><b>01 / KOReader</b><span>Para abrir y leer tus libros.</span></p><p><b>02 / SimpleUI</b><span>Una portada que haces tuya.</span></p><p><b>03 / Reading Log</b><span>Tu tiempo, rachas y calendario.</span></p></div>
+  <section class="video-section wrap section-space" id="video" aria-labelledby="video-title">
+    <div><p class="eyebrow">PRIMERO, UN VISTAZO</p><h2 id="video-title">Todo el recorrido.<br><em>En 2 minutos y 19.</em></h2><p>El tutorial en vertical, con pausa y controles para seguirlo a tu ritmo. Debajo tienes cada paso por escrito y los textos listos para copiar.</p><a class="text-link" href="#guia">Prefiero leer la guía ↓</a><p class="small muted">El vídeo se reproduce solo cuando tú lo decides.</p></div>
+    <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/poster.jpg" width="1080" height="1920" aria-label="Tutorial: así configuré mi Kobo, 2 minutos y 19 segundos" aria-describedby="video-description"><source src="assets/tutorial.mp4" type="video/mp4"><p>Tu navegador no puede mostrar este vídeo. <a href="assets/tutorial.mp4">Abrir el MP4</a> o <a href="#guia">leer la guía</a>.</p></video><figcaption id="video-description">KOReader + SimpleUI + Reading Log · <a href="assets/tutorial.mp4" download>Descargar vídeo (9,3 MB)</a></figcaption></figure>
+  </section>
+  <section class="guide-shell" id="guia" aria-labelledby="guide-title"><div class="wrap">
+    <div class="section-heading"><p class="eyebrow">A TU RITMO · SIN SALTARSE PASOS</p><h2 id="guide-title">Del USB a tu nueva portada.</h2><p>Ten el Kobo y el ordenador a mano. Lee la preparación antes de copiar archivos.</p></div>
+    <aside class="compatibility" aria-labelledby="compat-title"><span class="compat-badge">4.x</span><div><h3 id="compat-title">Comprueba primero tu firmware</h3><p>En el Kobo: <b>Más → Configuración → Información del dispositivo</b>. Esta ruta manual está pensada para firmware <b>4.x</b> y sin otra instalación previa. <strong>Si empieza por 5, 6 u otra cifra, detente.</strong> Consulta la <a href="https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices">compatibilidad oficial de KOReader ↗</a>. Si ya tienes modificaciones, revisa su compatibilidad y conserva una copia antes de seguir.</p></div></aside>
+    <div class="guide-layout"><aside class="guide-nav"><p class="eyebrow">EN ESTA GUÍA</p><nav aria-label="Pasos de la guía"><a href="#preparacion">00 · Las cuatro descargas</a><a href="#paso-1">01 · Conecta el Kobo</a><a href="#paso-2">02 · Guarda una copia</a><a href="#paso-3">03 · Ajusta la biblioteca</a><a href="#paso-4">04 · NickelMenu</a><a href="#paso-5">05 · KOReader</a><a href="#paso-6">06 · Crea el acceso</a><a href="#paso-7">07 · Los plugins</a><a href="#paso-8">08 · Tu nueva portada</a></nav><a class="text-link" href="downloads/Guia.pdf" download>Guardar el PDF ↓</a></aside>
+    <div class="steps">
+      <section id="preparacion" class="step"><p class="step-number">PREPARACIÓN / 00</p><h3>Las cuatro descargas oficiales</h3><p>En cada proyecto, entra en <b>Releases → Assets</b>. Los números cambian con las versiones: busca estos nombres y evita los ZIP del código fuente.</p><div class="release-grid"><a href="https://github.com/pgaskin/NickelMenu/releases/latest"><b>NickelMenu ↗</b><code>KoboRoot.tgz</code></a><a href="https://github.com/koreader/koreader/releases/latest"><b>KOReader ↗</b><code>koreader-kobo-v….zip</code></a><a href="https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/latest"><b>SimpleUI ↗</b><code>simpleui.koplugin.zip</code></a><a href="https://github.com/stevenzamora1/reading-log/releases/latest"><b>Reading Log ↗</b><code>readinglog-….zip</code></a></div><p class="note">Elige el paquete <b>kobo</b> de KOReader; descarta <b>kobov5</b> para esta ruta. La guía usa KOReader <b>2026.03 o posterior</b> y SimpleUI <b>2.7.5 o posterior</b>.</p></section>
+      <section id="paso-1" class="step"><p class="step-number">CONEXIÓN / 01</p><h3>Conecta el Kobo por USB</h3><p>Pulsa <b>Conectar</b> en el lector. Abre <b>KOBOeReader</b> en Finder o en el Explorador de archivos. A esa primera pantalla de la unidad la llamaremos <b>raíz del Kobo</b>.</p><div class="note"><p><b>Mac:</b> muestra los archivos ocultos con <kbd>⌘</kbd> + <kbd>Mayúsculas</kbd> + <kbd>.</kbd> en Finder.</p><p><b>Windows 11:</b> en <b>Ver → Mostrar</b>, activa <b>Elementos ocultos</b> y <b>Extensiones de nombre de archivo</b>.</p></div></section>
+      <section id="paso-2" class="step"><p class="step-number">COPIA DE SEGURIDAD / 02</p><h3>Protege tu biblioteca</h3><p>Copia tus documentos importantes y la configuración al ordenador antes de modificar el dispositivo. Busca este archivo y guarda una copia fuera del Kobo:</p><pre><code>.kobo/Kobo/Kobo eReader.conf</code></pre><p>Abre el original en el Kobo con un editor de <b>texto plano</b>: TextEdit en modo texto sin formato en Mac, o Bloc de notas en Windows.</p></section>
+      <section id="paso-3" class="step"><p class="step-number">BIBLIOTECA / 03</p><h3>Evita que los iconos aparezcan como libros</h3><p>Busca <code>[FeatureSettings]</code>. Si falta, añade esa cabecera al final del archivo. Bajo la cabecera pega esta línea completa, <b>con sus barras dobles</b>, y guarda.</p><div class="code-card"><pre><code id="setting">ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)</code></pre><button type="button" data-copy="setting">Copiar la línea</button></div><p>Si ya existe <code>ExcludeSyncFolders</code>, compara el valor. Evita duplicarlo o reemplazar una regla personalizada sin revisarla. Conserva la extensión <code>.conf</code>.</p></section>
+      <section id="paso-4" class="step"><p class="step-number">LANZADOR / 04</p><h3>Prepara NickelMenu</h3><p>Copia <code>KoboRoot.tgz</code> tal cual dentro de <code>.kobo/</code>. Si el navegador lo descomprimió, vuelve a descargarlo conservando el archivo original. <b>Si ya hay otro paquete pendiente con ese nombre, detente.</b></p></section>
+      <section id="paso-5" class="step"><p class="step-number">LECTOR / 05</p><h3>Copia KOReader</h3><p>Descomprime el ZIP en el ordenador. En la raíz del Kobo crea <code>.adds</code> si falta. Copia dentro solo la carpeta <code>koreader</code>. Conserva cualquier otra utilidad que tengas en <code>.adds</code>.</p><pre><code>.adds/koreader/koreader.sh</code></pre></section>
+      <section id="paso-6" class="step"><p class="step-number">ACCESO / 06</p><h3>Un botón para abrir KOReader</h3><p>Crea <code>nm</code> dentro de <code>.adds</code> si aún no existe. Descarga el archivo <b>koreader</b> de esta guía y cópialo ahí. También puedes crearlo como texto plano UTF-8 con saltos LF, <b>sin extensión</b>, con esta única línea:</p><div class="code-card"><pre><code id="launcher">menu_item:main:KOReader:cmd_spawn:quiet:exec /mnt/onboard/.adds/koreader/koreader.sh</code></pre><button type="button" data-copy="launcher">Copiar el acceso</button></div><a class="button dark" href="downloads/koreader" download="koreader">Descargar koreader <span aria-hidden="true">↓</span></a><p class="note">Su destino es <code>.adds/nm/koreader</code>. Comprueba que no se ha añadido <code>.txt</code>. La carpeta del lector y el archivo de acceso se llaman igual, pero están en lugares distintos.</p></section>
+      <section id="paso-7" class="step"><p class="step-number">PLUGINS / 07</p><h3>Añade SimpleUI y Reading Log</h3><p>Extrae ambos ZIP en el ordenador y copia las carpetas <code>.koplugin</code> en <code>.adds/koreader/plugins/</code>. Dentro de cada una verás <code>main.lua</code> y <code>_meta.lua</code> directamente. Comprueba el árbol antes de expulsar.</p><pre class="file-tree"><code>KOBOeReader/
+├── .kobo/
+│   ├── KoboRoot.tgz
+│   └── Kobo/Kobo eReader.conf
+└── .adds/
+    ├── nm/koreader
+    └── koreader/
+        ├── koreader.sh
+        └── plugins/
+            ├── simpleui.koplugin/
+            └── readinglog.koplugin/</code></pre></section>
+      <section id="paso-8" class="step"><p class="step-number">PERSONALIZACIÓN / 08</p><h3>Elige qué ver al encenderlo</h3><p>Expulsa la unidad de forma segura, desconecta el cable y espera a que el Kobo termine de actualizarse y reiniciarse. Entra en <b>NickelMenu → KOReader</b> y completa la bienvenida de SimpleUI. Reinicia KOReader si te lo pide.</p><div class="screenshots"><figure><img src="assets/home.jpg" alt="Pantalla de inicio de SimpleUI con módulos de biblioteca y lectura" width="380" height="500" loading="lazy"><figcaption>SimpleUI · Inicio</figcaption></figure><figure><img src="assets/forest.jpg" alt="Panel Forest de Reading Log con el calendario de actividad" width="380" height="506" loading="lazy"><figcaption>Reading Log · Forest</figcaption></figure></div><h4>El panel de la foto</h4><p>En SimpleUI abre <b>Ajustes → Pantalla de inicio → Editor de diseño</b>. Abre la página 1, pulsa <b>Agregar módulo</b> y selecciona <b>Reading Log · Dashboard</b>. Deja el panel solo en esa página. Mantén pulsado para ajustar la altura y el margen. Si quieres conservar otros módulos, elige tarjetas individuales.</p><h4>Los estilos y las estadísticas</h4><p>Entra en <b>Biblioteca</b>, toca el borde superior y abre <b>Herramientas → Reading Log → Estilos y colores → Obtener más estilos</b>. Con Wi-Fi, descarga y selecciona un <a href="https://github.com/stevenzamora1/reading-log-styles">tema oficial ↗</a>. Prueba el modo oscuro si buscas un fondo como el de la foto.</p><p class="note">Los nombres de los menús pueden variar según el idioma y la versión. Para volver al sistema de Kobo, elige <b>Salir</b> en KOReader. Los libros con DRM de la tienda se leen en el sistema original.</p></section>
+    </div></div>
+  </div></section>
+  <section class="downloads wrap section-space" id="descargas" aria-labelledby="downloads-title"><div><p class="eyebrow">PARA TENERLO A MANO</p><h2 id="downloads-title">La guía también<br><em>va contigo.</em></h2><p>Guarda el PDF o descarga el paquete de apoyo. Los programas se descargan desde sus proyectos oficiales, en el paso 00.</p></div><div class="download-list"><a href="downloads/Guia.pdf" download><span><b>Guía en PDF</b><small>4 páginas · ~305 KB</small></span><span aria-hidden="true">↓</span></a><a href="downloads/Guia-Kobo.zip" download><span><b>Paquete de la guía</b><small>HTML, PDF, imágenes y archivos de apoyo · ~435 KB</small></span><span aria-hidden="true">↓</span></a><a href="downloads/koreader" download="koreader"><span><b>Acceso koreader</b><small>Archivo de texto sin extensión · 85 bytes</small></span><span aria-hidden="true">↓</span></a></div></section>
+  <section class="troubleshooting wrap section-space" id="ayuda" aria-labelledby="help-title"><p class="eyebrow">SI ALGO NO ENCAJA</p><h2 id="help-title">Antes de volver a empezar.</h2><details><summary>No veo las carpetas .kobo o .adds</summary><p>Activa los archivos ocultos como indica el paso 01. <code>.adds</code> puede no existir todavía: créala en la raíz del Kobo. El punto inicial forma parte del nombre.</p></details><details><summary>No aparece KOReader en NickelMenu</summary><p>Comprueba que NickelMenu terminó de instalarse tras expulsar el Kobo. El acceso debe estar en <code>.adds/nm/koreader</code>, sin <code>.txt</code>, y apuntar al archivo <code>.adds/koreader/koreader.sh</code>. Revisa el árbol del paso 07 y la <a href="https://github.com/pgaskin/NickelMenu">ayuda oficial de NickelMenu</a>.</p></details><details><summary>No aparece un plugin o faltan datos en el panel</summary><p>Comprueba que <code>main.lua</code> y <code>_meta.lua</code> están directamente dentro de cada carpeta <code>.koplugin</code>, sin una carpeta duplicada intermedia. Comprueba que estén activos <b>CoverBrowser</b> y <b>Estadísticas de lectura</b>. Abre un libro sin DRM en KOReader y lee unos minutos para registrar actividad.</p></details><details><summary>Mi firmware es 5.x, 6.x o ya tengo modificaciones</summary><p>Esta guía no cubre esa instalación. Detén esta ruta y consulta la <a href="https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices">guía oficial de instalación y compatibilidad</a> para tu dispositivo. Conserva tu copia de seguridad.</p></details></section>
+</main>
+<footer class="wrap footer"><div><a class="brand" href="#inicio">MI KOBO <span class="brand-sub">/ HECHO PARA LEER</span></a><p>Guía, foto y tutorial de <a href="https://x.com/guinruneh/status/2133148452397740307">@guinruneh · Ver la publicación original ↗</a>.</p><p class="small muted">Capturas de los proyectos SimpleUI y Reading Log incluidas en la guía. Gracias a quienes mantienen <a href="https://github.com/koreader/koreader">KOReader</a>, <a href="https://github.com/pgaskin/NickelMenu">NickelMenu</a>, <a href="https://github.com/doctorhetfield-cmd/simpleui.koplugin">SimpleUI</a> y <a href="https://github.com/stevenzamora1/reading-log">Reading Log</a>.</p></div><a class="text-link" href="#inicio">Volver arriba ↑</a></footer>
+<p id="copy-status" role="status" aria-live="polite" class="copy-status"></p>
+</body>
+</html>
